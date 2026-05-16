@@ -1,0 +1,47 @@
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #2C3E50;
+  --accent-color: #3498DB;
+  --header-bg: #ECF0F1;
+}
+
+body.dark-theme {
+  --bg-color: #2C3E50;
+  --text-color: #ECF0F1;
+  --accent-color: #E74C3C;
+  --header-bg: #34495E;
+}
+
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  background-color: var(--header-bg);
+  padding: 20px;
+  text-align: center;
+}
+
+h1, h2 {
+  color: var(--accent-color);
+}
+
+button {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
